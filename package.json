@@ -1,0 +1,30 @@
+{
+  "name": "queue-s3-kafka",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "watch": "tsc -w",
+    "serve": "nodemon dist/index.js",
+    "dev": "concurrently \"pnpm:watch\" \"pnpm:serve\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.18.2",
+  "devDependencies": {
+    "@types/kafkajs": "^1.9.0",
+    "@types/node": "^24.9.1",
+    "concurrently": "^9.2.1",
+    "nodemon": "^3.1.10",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "kafkajs": "^2.2.4"
+  }
+}
